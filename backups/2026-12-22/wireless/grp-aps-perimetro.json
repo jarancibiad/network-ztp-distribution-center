@@ -1,0 +1,11 @@
+! generado: 2026-12-22T13:04:13+00:00
+! unidad: grp-aps-perimetro
+{
+  "group": "grp-aps-perimetro",
+  "ssids": [
+    "MELI-CORP",
+    "MELI-WMS",
+    "MELI-GUEST"
+  ],
+  "forward_mode": "tunnel"
+}
