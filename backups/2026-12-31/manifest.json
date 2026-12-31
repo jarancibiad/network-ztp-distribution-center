@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T13:35:15+00:00",
+  "units": [
+    {
+      "key": "agg-01",
+      "role": "aggregation",
+      "file": "2026-12-31/aggregation/agg-01.cfg",
+      "sha256": "31cca95058780023",
+      "bytes": 140
+    },
+    {
+      "key": "agg-02",
+      "role": "aggregation",
+      "file": "2026-12-31/aggregation/agg-02.cfg",
+      "sha256": "d5c861aeae1e0ba5",
+      "bytes": 140
+    },
+    {
+      "key": "acc-sw-r01-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r01-1.cfg",
+      "sha256": "04d6dff60da3598c",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r01-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r01-2.cfg",
+      "sha256": "bc89c093cd12bf61",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r01-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r01-3.cfg",
+      "sha256": "500e4c35dccd3d46",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r01-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r01-4.cfg",
+      "sha256": "8437bfda55947f7a",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r02-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r02-1.cfg",
+      "sha256": "3b2f562c1dbbd8f3",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r02-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r02-2.cfg",
+      "sha256": "03d21182c45ae5d2",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r02-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r02-3.cfg",
+      "sha256": "f7dcdbd8049b00c7",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r02-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r02-4.cfg",
+      "sha256": "63ed7e23465f6d29",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r03-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r03-1.cfg",
+      "sha256": "45b7c080a4cd5917",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r03-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r03-2.cfg",
+      "sha256": "03a492902a43118d",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r03-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r03-3.cfg",
+      "sha256": "145e4e488a832725",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r03-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r03-4.cfg",
+      "sha256": "0f135f42c76fd371",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r04-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r04-1.cfg",
+      "sha256": "d94d28e525de6f52",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r04-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r04-2.cfg",
+      "sha256": "febf244d3448c598",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r04-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r04-3.cfg",
+      "sha256": "9a3f8ce1baadd5db",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r04-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r04-4.cfg",
+      "sha256": "45cdb5b99d0bd2ef",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r05-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r05-1.cfg",
+      "sha256": "0ad77ca43cd26c8e",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r05-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r05-2.cfg",
+      "sha256": "9e15d6888cb70924",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r05-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r05-3.cfg",
+      "sha256": "e1b4087c61b98654",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r05-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r05-4.cfg",
+      "sha256": "9135e659e026ecd9",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r06-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r06-1.cfg",
+      "sha256": "91fd04923d0a11b8",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r06-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r06-2.cfg",
+      "sha256": "a2d20b57110cef26",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r06-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r06-3.cfg",
+      "sha256": "43d8f2f2d728f525",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r06-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r06-4.cfg",
+      "sha256": "39c4123a83d1e4ef",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r07-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r07-1.cfg",
+      "sha256": "562b2dccb037de1c",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r07-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r07-2.cfg",
+      "sha256": "d45dbeaba286ca08",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r07-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r07-3.cfg",
+      "sha256": "6d3181bf343e8ee0",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r07-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r07-4.cfg",
+      "sha256": "baaa68e94a7271a6",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r08-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r08-1.cfg",
+      "sha256": "2821d108824919af",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r08-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r08-2.cfg",
+      "sha256": "d20f34c5974a2273",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r08-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r08-3.cfg",
+      "sha256": "1e78a433cf17af4d",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r08-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r08-4.cfg",
+      "sha256": "290a78a69abb4a00",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r09-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r09-1.cfg",
+      "sha256": "25e97f79e89ca741",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r09-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r09-2.cfg",
+      "sha256": "84adc70b5f8cd06b",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r09-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r09-3.cfg",
+      "sha256": "eeb07f6dc0a45481",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r09-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r09-4.cfg",
+      "sha256": "79f139818cf006dc",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r10-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r10-1.cfg",
+      "sha256": "b3dfeeaded07856e",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r10-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r10-2.cfg",
+      "sha256": "a25b1a5b22d0eadd",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r10-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r10-3.cfg",
+      "sha256": "ab5eb1ea5ddb409e",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r10-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r10-4.cfg",
+      "sha256": "8c0b94bf7bf588da",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r11-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r11-1.cfg",
+      "sha256": "9c428883e0268a79",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r11-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r11-2.cfg",
+      "sha256": "0bba7f1e40033e2d",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r11-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r11-3.cfg",
+      "sha256": "beb3a82117add31f",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r11-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r11-4.cfg",
+      "sha256": "8155cfa147634b5e",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r12-1",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r12-1.cfg",
+      "sha256": "af092a050bd1d8ec",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r12-2",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r12-2.cfg",
+      "sha256": "28ed6b30199632c8",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r12-3",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r12-3.cfg",
+      "sha256": "b99a0b16d4b6ec17",
+      "bytes": 152
+    },
+    {
+      "key": "acc-sw-r12-4",
+      "role": "access",
+      "file": "2026-12-31/access/acc-sw-r12-4.cfg",
+      "sha256": "d61071ca275e50ce",
+      "bytes": 152
+    },
+    {
+      "key": "grp-aps-bodega-principal",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/grp-aps-bodega-principal.json",
+      "sha256": "54cddcc61c1c117d",
+      "bytes": 211
+    },
+    {
+      "key": "grp-aps-andenes",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/grp-aps-andenes.json",
+      "sha256": "cea0ed1b9b2a6d08",
+      "bytes": 193
+    },
+    {
+      "key": "grp-aps-oficinas",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/grp-aps-oficinas.json",
+      "sha256": "6e5a6d8161611e0e",
+      "bytes": 195
+    },
+    {
+      "key": "grp-aps-zonas-comunes",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/grp-aps-zonas-comunes.json",
+      "sha256": "8c1aae2e896f0f53",
+      "bytes": 205
+    },
+    {
+      "key": "grp-aps-perimetro",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/grp-aps-perimetro.json",
+      "sha256": "268949631e60a4c5",
+      "bytes": 197
+    },
+    {
+      "key": "gw-mob-01",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/gw-mob-01.cfg",
+      "sha256": "2818b15093cd334b",
+      "bytes": 146
+    },
+    {
+      "key": "gw-mob-02",
+      "role": "wireless",
+      "file": "2026-12-31/wireless/gw-mob-02.cfg",
+      "sha256": "63d58fc4befa5561",
+      "bytes": 146
+    },
+    {
+      "key": "fw-perim-01",
+      "role": "firewall",
+      "file": "2026-12-31/firewall/fw-perim-01.xml",
+      "sha256": "bd443c118dc262c4",
+      "bytes": 186
+    },
+    {
+      "key": "fw-perim-02",
+      "role": "firewall",
+      "file": "2026-12-31/firewall/fw-perim-02.xml",
+      "sha256": "40a6f7b84a309884",
+      "bytes": 186
+    }
+  ]
+}
