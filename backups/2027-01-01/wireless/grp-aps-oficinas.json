@@ -1,0 +1,11 @@
+! generado: 2027-01-01T14:02:53+00:00
+! unidad: grp-aps-oficinas
+{
+  "group": "grp-aps-oficinas",
+  "ssids": [
+    "MELI-CORP",
+    "MELI-WMS",
+    "MELI-GUEST"
+  ],
+  "forward_mode": "tunnel"
+}
